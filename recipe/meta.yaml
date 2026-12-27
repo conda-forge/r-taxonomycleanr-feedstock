@@ -5,14 +5,14 @@
 
 package:
   name: r-taxonomycleanr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: {{ github }}/archive/{{ commit }}.tar.gz
   sha256: 4dba7cc0aebe8a7a095219b09d2d5f97727ad263d06f5122321edd9a55f8b25f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
